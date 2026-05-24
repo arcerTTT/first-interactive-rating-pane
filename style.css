@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body  {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Overpass', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    background-color: hsl(216, 12%, 8%);
+}
+
+.rating-container {
+    background-color: hsl(213, 19%, 18%);
+    width: 100%;
+    max-width: 350px;
+    padding: 2rem;
+    border-radius: 30px;
+    margin: auto;
+}
+
+.star-image {
+    display: block;
+    background-color: hsl(213, 19%, 24%);
+    width: 50px;
+    height: 50px;
+    padding: 16px;
+    border-radius: 50%;
+    margin-bottom: 30px;
+}
+
+.rating-title {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.rating-text {
+    color: hsl(217, 12%, 63%);
+    line-height: 150%;
+    margin-bottom: 20px;
+}
+
+.rating-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+input {
+    display: none;
+}
+
+label {
+    width: 50px;
+    height: 50px;
+    background-color: hsl(213, 19%, 24%);
+    color: hsl(217, 12%, 63%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+label:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: white;
+}
+
+
+
+input[type="radio"]:checked + label {
+    background-color: white;
+    color: hsl(216, 12%, 8%);
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: hsl(25, 97%, 53%);
+    color: hsl(213, 19%, 18%);
+    padding: 14px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    border: none;
+    border-radius: 24px;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #fff;
+}
+
+.thank-you-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.thank-you-img {
+    display: block;
+    margin-bottom: 30px;
+}
+
+.selected-rating {
+    background-color: hsl(213, 19%, 24%);
+    color: hsl(25, 97%, 53%);
+    border-radius: 25px;
+    padding: 5px 15px;
+    margin-bottom: 20px;
+}
+
+.thank-you-text {
+    color: hsl(217, 12%, 63%);
+    margin-top: 0px;
+    line-height: 150%;
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.attribution {
+    text-align: center;
+    padding: 20px;
+    color: hsl(217, 12%, 63%);
+}
